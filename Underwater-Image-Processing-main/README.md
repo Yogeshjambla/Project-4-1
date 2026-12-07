@@ -31,8 +31,5 @@ This repository contains a **sanitized academic version** of an academic project
 
 All data, logic, and implementations are generalized and intended strictly for **educational and demonstration purposes**. No proprietary or real-world industrial images are included.
 
-## Author
 
-Sangramjit Sarkar
-B.Tech Computer Science Engineering
 
